@@ -47,6 +47,9 @@ Code may power the systems — but people, vision, and clarity build the future.
 - **Certifications** - AWS | Oracle | Java | Web Services | Finance
 
 ### Currently Learning:
+- Reading Designing Data-Intensive Applications, 2nd Edition  - Martin Kleppmann, Chris Riccomini
+
+### Currently Completed:
 - Learn and Build Application using Harness Agent - [Hermes Agent](https://github.com/nousresearch/hermes-agent)
 - Learning how to build MCP servers to manage Domain Knowledge using [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
 - Enjoy IoT Coding using python, Web 3.0 using [Solidity](https://soliditylang.org/), [Qiskit](https://qiskit.org/) for Quantum algorithm developement and developing apps on block chain
