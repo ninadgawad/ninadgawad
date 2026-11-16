@@ -50,6 +50,7 @@ Code may power the systems — but people, vision, and clarity build the future.
 - Forward Deployed Engineering (FDE) - Reading the book The Forward Deployed Engineer by Paden Gayle
 
 ### Recently Completed:
+- Delivered a application from idea to production in a week using Gen AI ADLC
 - Learn and Build Application using Harness Agent - [Hermes Agent](https://github.com/nousresearch/hermes-agent)
 - Learning how to build MCP servers to manage Domain Knowledge using [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
 - Enjoy IoT Coding using python, Web 3.0 using [Solidity](https://soliditylang.org/), [Qiskit](https://qiskit.org/) for Quantum algorithm developement and developing apps on block chain
