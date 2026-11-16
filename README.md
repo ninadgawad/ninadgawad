@@ -66,7 +66,10 @@ Code may power the systems — but people, vision, and clarity build the future.
 ## Career Snapshot
 | Experience | Focus Area |
 |------------|------------|
-| **1000+** | Production System Deployments |
-| **100+** | Technical Leads & Architecture Reviews |
-| **20+ Years** | Enterprise Software Architecture |
-| **10+** | Cloud Migrations (AWS/Azure/GCP) |
+| **109+** | Technical Leads & Architecture Reviews |
+| **22+ Years** | Enterprise Software Architecture |
+| **18+** | Production Application Managed |
+| **12+** | Cloud Migrations (AWS/Azure/GCP) |
+| **4** | Platform Migrations (Vendor Exit/Tomcat Exit/Cloud Migration/Micorservices) |
+| **2** | GenAI Agents Running in Produciton (Workflow/Summarization) |
+
