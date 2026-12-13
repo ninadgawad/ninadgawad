@@ -1,10 +1,7 @@
 ## Technology Executive | Engineering Leader | AI Architect | Innovator
 
-Hi, I'm Ninad! - a technology leader and software engineering strategist with 20+ years of experience building scalable systems, mentoring global teams, and driving transformative innovation across industries. 
-Passionate about innovation and strategic leadership, I empower teams to build impactful, future-ready solutions. 
-- I specialize in designing enterprise-grade platforms, leading AI/ML and cloud-native initiatives, and aligning engineering execution with business strategy.
-- From startup scrappiness to enterprise scale, I’ve led high-impact teams, implemented architectural best practices, and built platforms adopted across global organizations.
-- I’m deeply passionate about developer experience, emerging technologies (LLMs, data mesh, Web3), and building inclusive cultures where innovation thrives.
+I lead engineering organizations where delivery speed and regulatory control have to coexist. 
+22+ years in enterprise technology, 5+ leading engineering in regulated financial services.
 
 This GitHub reflects my journey: astronomy, hobby, open-source contributions, system design playbooks, AI research, and experiments-in-progress.
 ```
