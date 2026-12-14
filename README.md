@@ -51,7 +51,7 @@ Code may power the systems — but people, vision, and clarity build the future.
 - Learn and Build Application using Harness Agent - [Hermes Agent](https://github.com/nousresearch/hermes-agent)
 - Learning how to build MCP servers to manage Domain Knowledge using [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
 - Enjoy IoT Coding using python, Web 3.0 using [Solidity](https://soliditylang.org/), [Qiskit](https://qiskit.org/) for Quantum algorithm developement and developing apps on block chain
-- Exploring new technologies like **Big Data** for Data Management Goevrance and analytics using Spark/Scala/Java/Python 
+- Exploring new technologies like **Big Data** for Data Management Governance and analytics using Spark/Scala/Java/Python 
 - Knowledge of **AI/ML** and completed **Natural Language Processing** Course from Coursera
 
 ### Recent Focus Areas
@@ -67,7 +67,7 @@ Code may power the systems — but people, vision, and clarity build the future.
 | **22+ Years** | Enterprise Software Architecture |
 | **18+** | Production Application Managed |
 | **12+** | Cloud Migrations (AWS/Azure/GCP) |
-| **4+** | Platform Migrations (Vendor Exit/Tomcat Exit/Cloud Migration/Micorservices) |
+| **4+** | Platform Migrations (Vendor Exit/Tomcat Exit/Cloud Migration/TLM/Security Evergreen) |
 | **3+** | GenAI Agents (Workflow/Summarization) |
 
 
