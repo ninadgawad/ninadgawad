@@ -68,6 +68,6 @@ Code may power the systems — but people, vision, and clarity build the future.
 | **18+** | Production Application Managed |
 | **12+** | Cloud Migrations (AWS/Azure/GCP) |
 | **4+** | Platform Migrations (Vendor Exit/Tomcat Exit/Cloud Migration/TLM/Security Evergreen) |
-| **3+** | GenAI Agents (Workflow/Summarization) |
+| **3+** | GenAI Agents (Workflow Automatation/Summarization/Regulatory Document Analysis) |
 
 
