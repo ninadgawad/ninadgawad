@@ -40,7 +40,7 @@ Code may power the systems — but people, vision, and clarity build the future.
 - **Leadership** - Team Building, Strategic Planning, Decision-Making, Empower
 - **Methodologies** - Agile, Scrum, Kanban
 - **Tools & DevOps** - IntelliJ, VSCode, Git, Docker, Jenkins, Harness, Dynatrace, Splunk, Grafana
-- **AI Coding Harness** - Claude Code |  Roo Code |  Antigravity |  Githup Copilot  
+- **AI Coding Harness** - Claude Code |  Roo Code |  Antigravity |  Github Copilot  
 - **Certifications** - AWS | Oracle | Java | Web Services | Finance
 
 ### Currently Learning: 
@@ -67,7 +67,7 @@ Code may power the systems — but people, vision, and clarity build the future.
 | **22+ Years** | Enterprise Software Architecture |
 | **18+** | Production Application Managed |
 | **12+** | Cloud Migrations (AWS/Azure/GCP) |
-| **4** | Platform Migrations (Vendor Exit/Tomcat Exit/Cloud Migration/Micorservices) |
-| **2** | GenAI Agents Running in Produciton (Workflow/Summarization) |
+| **4+** | Platform Migrations (Vendor Exit/Tomcat Exit/Cloud Migration/Micorservices) |
+| **3+** | GenAI Agents (Workflow/Summarization) |
 
 
