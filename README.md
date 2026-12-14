@@ -70,3 +70,4 @@ Code may power the systems — but people, vision, and clarity build the future.
 | **4** | Platform Migrations (Vendor Exit/Tomcat Exit/Cloud Migration/Micorservices) |
 | **2** | GenAI Agents Running in Produciton (Workflow/Summarization) |
 
+
