@@ -54,8 +54,9 @@ Code may power the systems — but people, vision, and clarity build the future.
 - Exploring new technologies like **Big Data** for Data Management Governance and analytics using Spark/Scala/Java/Python 
 - Knowledge of **AI/ML** and completed **Natural Language Processing** Course from Coursera
 
-### Recent Focus Areas
+### Focus Areas
 - **AI-Augmented Architecture** - Integrating LLMs into system design workflows
+- **AI governance and model risk** - Ensuring AI is used as per legal and regulatory guidelines and as per local laws
 - **Sustainable Architecture** - Energy-efficient cloud patterns  
 - **Platform Engineering** - Internal developer platform strategies
 - **Legacy Modernization** - Strangler Fig and evolutionary architecture patterns
