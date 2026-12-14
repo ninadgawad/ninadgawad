@@ -27,7 +27,7 @@ Code may power the systems — but people, vision, and clarity build the future.
 - **Databases** - Experienced in designing and optimizing database schemas with SQL (Oracle 19c, PostgreSQL), Object Store (S3) and NoSQL (MongoDB) databases.
 
 ### Key Achievements:
-- Led a cross-functional team in delivering multiple regulatory finacial technology based projects on schedule, resulting in vendor exit and significant long term cost benefits.
+- Led a cross-functional team in delivering multiple regulatory financial technology based projects on schedule, resulting in vendor exit and significant long term cost benefits.
 - Implemented microservices architecture, enhancing system flexibility and scalability.
 - Implemented agile methodologies, increasing team productivity.
 - Pioneered new products in our organization, earning industry recognition for technological excellence as well as filed Patent.
